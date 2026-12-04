@@ -10,6 +10,8 @@ nav_order: 5
 
 **Updated September 2026**:
 
+**Operational roles**: For program, management, and applied forecasting positions in our Human-Centered Weather Forecasting (HCWF) team, see [HCWF Operational Roles]({{ '/hcwf_positions/' | relative_url }}).
+
 We are always looking for outstanding applicants for Ph.D., postdoc, research scientist, and undergrad intern positions with a strong background in at least one of these areas:
 
 1. climate physics (theory and modeling),
@@ -27,8 +29,6 @@ D) [Designing probabilistic AI monsoon forecasts to inform agricultural decision
 E) [Analytical and AI-discovered stable, accurate, and generalizable subgrid-scale closure for geophysical turbulence (PRL)](https://journals.aps.org/prl/abstract/10.1103/v28b-5qmp)
 
 All researchers will benefit from our group’s involvement in multi-institutional, international collaborative projects and UChicago’s thriving and expanding programs in [AI for Climate](https://datascience.uchicago.edu/research/aice-ai-for-climate/), [Climate Science](https://geosci.uchicago.edu/research/atmospheres-oceans-ice-and-climate/), [AI+Science](https://datascience.uchicago.edu/research/ai-science/), [Computational and Applied Math](https://cam.uchicago.edu/about/), [Data Science](https://datascience.uchicago.edu), and [Climate Systems Engineering](https://climateengineering.uchicago.edu), as well as Argonne National Lab’s initiative around AI+science and climate science and our collaborations with tech companies.
-
-**Operational roles**: For program, management, and applied forecasting positions in our Human-Centered Weather Forecasting (HCWF) team, see [HCWF Operational Roles]({{ '/hcwf_positions/' | relative_url }}).
 
 **Postdoc applicants**: We currently have three groups of positions; all will be reviewed on a rolling basis starting Sep. 15.
 
