@@ -8,7 +8,7 @@ nav_order: 5
 
 # Available Positions
 
-**Updated September 2026**:
+**Updated December 2026**:
 
 **Operational roles**: For program, management, and applied forecasting positions in our Human-Centered Weather Forecasting (HCWF) team, see [HCWF Operational Roles]({{ '/hcwf_positions/' | relative_url }}).
 
