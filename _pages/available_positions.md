@@ -13,13 +13,13 @@ nav_order: 5
 We are always looking for outstanding applicants for Ph.D., postdoc, research scientist, and undergrad intern positions with a strong background in at least one of these areas:
 
 1. climate physics (theory and modeling),
-2. nonlinear dynamics (especially choas, turbulence, and rare events),
+2. nonlinear dynamics (especially chaos, turbulence, and rare events),
 3. applied and computational mathematics,
 4. scientific machine learning (theory and practice).
 
 See the sections below for details on how to apply.
 
-Currently, our interests are mainly in the direction of ideas, approaches, and questions discused in the following papers and their intersections  
+Currently, our interests are mainly in the direction of ideas, approaches, and questions discussed in the following papers and their intersections  
 A) [Missing the butterfly and predicting the past: Features or bugs of accurate AI weather models?](https://arxiv.org/abs/2608.25835)  
 B) [Can AI weather models predict out-of-distribution gray swan tropical cyclones? (PNAS)](https://www.pnas.org/doi/abs/10.1073/pnas.2420914122) and [Predicting regional gray swans via translocation: AI weather models and Dubai's unprecedented 2024 rainfall (Science Advances)](https://arxiv.org/abs/2505.10241)  
 C) [AI-boosted rare event sampling to characterize extreme weather (PRL)](https://link.aps.org/doi/10.1103/b1gc-9c2q)  
@@ -27,6 +27,8 @@ D) [Designing probabilistic AI monsoon forecasts to inform agricultural decision
 E) [Analytical and AI-discovered stable, accurate, and generalizable subgrid-scale closure for geophysical turbulence (PRL)](https://journals.aps.org/prl/abstract/10.1103/v28b-5qmp)
 
 All researchers will benefit from our group’s involvement in multi-institutional, international collaborative projects and UChicago’s thriving and expanding programs in [AI for Climate](https://datascience.uchicago.edu/research/aice-ai-for-climate/), [Climate Science](https://geosci.uchicago.edu/research/atmospheres-oceans-ice-and-climate/), [AI+Science](https://datascience.uchicago.edu/research/ai-science/), [Computational and Applied Math](https://cam.uchicago.edu/about/), [Data Science](https://datascience.uchicago.edu), and [Climate Systems Engineering](https://climateengineering.uchicago.edu), as well as Argonne National Lab’s initiative around AI+science and climate science and our collaborations with tech companies.
+
+**Operational roles**: For program, management, and applied forecasting positions in our Human-Centered Weather Forecasting (HCWF) team, see [HCWF Operational Roles]({{ '/hcwf_positions/' | relative_url }}).
 
 **Postdoc applicants**: We currently have three groups of positions; all will be reviewed on a rolling basis starting Sep. 15.
 
