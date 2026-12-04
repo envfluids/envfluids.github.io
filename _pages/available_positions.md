@@ -12,7 +12,7 @@ nav_order: 5
 
 **Operational roles**: For program, management, and applied forecasting positions in our Human-Centered Weather Forecasting (HCWF) team, see [HCWF Operational Roles]({{ '/hcwf_positions/' | relative_url }}).
 
-We are always looking for outstanding applicants for Ph.D., postdoc, research scientist, and undergrad intern positions with a strong background in at least one of these areas:
+**Research roles**: We are always looking for outstanding applicants for Ph.D., postdoc, research scientist, and undergrad intern positions with a strong background in at least one of these areas:
 
 1. climate physics (theory and modeling),
 2. nonlinear dynamics (especially chaos, turbulence, and rare events),
