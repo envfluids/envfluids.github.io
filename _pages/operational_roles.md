@@ -6,10 +6,9 @@ nav: false
 nav_order: 9
 ---
 
-
 # Human-Centered Weather Forecasting (HCWF) Team
 
-*For Ph.D., postdoc, research scientist, and internship positions in the broader group, see [Available Positions]({{ '/positions/' | relative_url }}).*
+_For Ph.D., postdoc, research scientist, and internship positions in the broader group, see [Available Positions]({{ '/positions/' | relative_url }})._
 
 We advance AI-based weather forecasting for real-world decision-making through the Human-Centered Weather Forecasting (HCWF) initiative and the AI for Climate (AICE) initiative, a joint program of the Data Science Institute and the Institute for Climate and Sustainable Growth.
 
