@@ -6,7 +6,9 @@ nav: false
 nav_order: 9
 ---
 
-# Human-Centered Weather Forecasting (HCWF) Team
+# Operational positions
+
+**Human-Centered Weather Forecasting (HCWF) Team**
 
 _For Ph.D., postdoc, research scientist, and internship positions in the broader group, see [Available Positions]({{ '/positions/' | relative_url }})._
 
@@ -38,13 +40,15 @@ Please apply to the position that best matches your experience. All documents mu
 
 Our research takes an interdisciplinary approach, including co-designing forecast targets, such as rainy-season onset and dry-spell length, with economists, agronomists, and public health researchers.
 
-We welcome expressions of interests from researchers with a PhD in climate or atmospheric science, physical oceanography, applied or computational mathematics, physics, engineering, or a related field, who are interested in contributing to this work in areas such as:
+We welcome expressions of interest from researchers with a PhD in climate or atmospheric science, physical oceanography, applied or computational mathematics, physics, engineering, or a related field, who are interested in contributing to this work in areas such as:
 
 - Developing benchmarks and metrics for AI weather models, especially for physical consistency.
 - Forecasting monsoons and extremes such as heat and heavy precipitation.
 - Hybrid AI–numerical weather prediction modeling and data assimilation
 - Studying the dynamics and predictability of high-impact weather using large observational, reanalysis, and model datasets
 
-Interested researchers are welcome to share their CV and a short statement (about one page) outlining their research interests and potential contributions to our work with Mauricio Ortiz-Riomalo ([ortizriomalo@uchicago.edu](mailto:ortizriomalo@uchicago.edu)).
+A more detailed description of the tentative role is available at <a href="{{ '/assets/pdf/Flyer_Climate%20Science%20for%20AI%20Weather%20Forecasting.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">this link</a>.
 
-We will reach out if a suitable opportunity becomes available. Expressions of interest are welcomed on an ongoing basis and are separate from formal applications for advertised positions.
+Interested researchers are welcome to share their CV and a short statement (about one page) outlining their research interests and potential contributions to our work with Mauricio Ortiz-Riomalo ([ortizriomalo@uchicago.edu](mailto:ortizriomalo@uchicago.edu)). We will reach out with the application link when the position goes live.
+
+Expressions of interest are welcomed on an ongoing basis and do not replace a formal application once the position is posted.

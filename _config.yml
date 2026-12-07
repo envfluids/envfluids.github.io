@@ -200,7 +200,7 @@ exclude:
   - assets/json/
   - assets/img/book_covers/
   - assets/img/publication_preview/
-  - assets/pdf/
+  - assets/pdf/example_pdf.pdf
   - assets/plotly/
   - assets/video/
 keep_files:
